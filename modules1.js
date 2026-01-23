@@ -3,4 +3,4 @@ const sayHi=()=>{
 }
 const abhi="abhishek"
 const yash="yash"
-module.exports =sayHi
+module.exports =sayHi,abhi,yash
